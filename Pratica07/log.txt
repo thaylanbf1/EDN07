@@ -1,0 +1,3 @@
+Epoch 1 - tempo: 3.45
+Epoch 2 - tempo: 3.80
+Epoch 3 - tempo: 4.10
